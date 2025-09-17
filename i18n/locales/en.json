@@ -1,0 +1,207 @@
+
+{
+  "header": {
+    "title": "Nano Banana",
+    "galleryButton": "My Creations"
+  },
+  "languages": {
+    "en": "English",
+    "pt-pt": "Português"
+  },
+  "controls": {
+    "mode": {
+      "image": "Image",
+      "video": "Video"
+    },
+    "promptLabel": "Describe Your Vision",
+    "promptPlaceholderImage": "e.g., An oil painting of a robot in a garden...",
+    "promptPlaceholderVideo": "e.g., A cinematic shot of a raccoon astronaut...",
+    "promptHistoryTitle": "Prompt History",
+    "promptBuilderTitle": "Prompt Builder",
+    "expandTitle": "Expand",
+    "promptingTipsTitle": "Prompting Tips",
+    "translateTitle": "Translate to English",
+    "negativePromptLabel": "Negative Prompt (Optional)",
+    "negativePromptPlaceholder": "e.g., blurry, text, watermark...",
+    "baseImageLabel": "Base Image (Optional)",
+    "blendImageLabel": "Blend Image (Optional)",
+    "aspectRatioLabel": "Aspect Ratio",
+    "advancedSettingsTitle": "Advanced Settings",
+    "seedLabel": "Seed",
+    "seedPlaceholder": "Random",
+    "seedRandomButtonTitle": "Generate Random Seed",
+    "seedDescription": "Use the same seed to get similar results for a prompt.",
+    "generateButton": "Create",
+    "generateButtonEditing": "Generate",
+    "generateButtonVideo": "Generate Video",
+    "clearAllButton": "Clear All"
+  },
+  "mediaDisplay": {
+    "welcomeTitle": "Welcome to Nano Banana Studio",
+    "welcomeMessage": "Your creative journey starts on the left. Let's make something amazing!",
+    "downloadTitle": "Download",
+    "useAsBaseTitle": "Use as Base Image",
+    "editTitle": "Edit Image"
+  },
+  "loading": {
+    "image": "Creating your vision...",
+    "edit": "Applying edits...",
+    "videoInit": "Initializing video generation...",
+    "videoFinalizing": "Finalizing video...",
+    "videoMessages": [
+      "Warming up the video synth...",
+      "Reticulating splines...",
+      "Polling for quantum entanglement...",
+      "Herding pixels into formation...",
+      "Applying banana-scented gloss...",
+      "Finalizing temporal flux...",
+      "Almost there, just polishing the photons..."
+    ]
+  },
+  "errors": {
+    "translationFailed": "Translation failed.",
+    "videoUriError": "Video generation finished but the server did not return a video URI.",
+    "videoFailed": "Video generation failed: {{message}}",
+    "imageEditor": {
+      "promptRequired": "Please enter a prompt to describe your edit.",
+      "maskNotFound": "Mask canvas not found",
+      "exportContextError": "Could not create export context",
+      "baseContextError": "Could not create base context",
+      "maskContextError": "Could not create mask context",
+      "editFailed": "Failed to edit image."
+    }
+  },
+  "imageUploader": {
+    "prompt": "Drag & drop or ",
+    "promptLink": "click to upload",
+    "removeTitle": "Remove image",
+    "fileTypeError": "Please upload an image file."
+  },
+  "promptHistory": {
+    "empty": "Your prompt history is empty.",
+    "deleteTitle": "Delete from history",
+    "clearAll": "Clear All History"
+  },
+  "modals": {
+    "promptEditor": {
+      "title": "Prompt Editor",
+      "placeholder": "Craft your detailed vision here...",
+      "doneButton": "Done"
+    },
+    "gallery": {
+      "title": "My Creations",
+      "reloadTitle": "Reload Creation",
+      "deleteTitle": "Delete Creation",
+      "confirmDelete": "Sure?",
+      "emptyTitle": "Your gallery is empty.",
+      "emptyMessage": "Start creating to see your masterpieces here!"
+    },
+    "promptBuilder": {
+      "title": "Prompt Builder",
+      "steps": ["Image Type", "Subject", "Art Style", "Details"],
+      "imageTypes": ["Photograph", "Illustration", "3D Render", "Oil Painting", "Charcoal Sketch"],
+      "artStyles": ["Cinematic", "Vintage", "Minimalist", "Hyperrealistic", "Fantasy", "Abstract", "Pop Art"],
+      "step1Title": "What kind of image are you creating?",
+      "step2Title": "What is the main subject?",
+      "step2Placeholder": "e.g., A wise old owl reading a book",
+      "step3Title": "Choose an art style.",
+      "step4Title": "Any additional details? (Optional)",
+      "step4Placeholder": "e.g., sitting on a branch in a magical forest, volumetric lighting",
+      "backButton": "Back",
+      "nextButton": "Next",
+      "buildButton": "Build Prompt",
+      "buildError": "Failed to build prompt."
+    },
+    "promptHelper": {
+      "title": "Prompt Helper",
+      "tabTitle": "Prompt Guide",
+      "promptLabel": "Prompt:",
+      "breakdownLabel": "Breakdown:",
+      "coreConceptsTitle": "Core Concepts",
+      "coreConceptsIntro": "A good prompt is like a recipe. The more precise your ingredients, the better the result. Combine these concepts to bring your vision to life:",
+      "conceptSubject": {
+        "title": "Subject:",
+        "desc": [" The main focus. What do you want to see? (e.g., ", "a majestic lion", ", ", "a futuristic cityscape", ")"]
+      },
+      "conceptMedium": {
+        "title": "Medium:",
+        "desc": [" The form of the art. (e.g., ", "photograph", ", ", "oil painting", ", ", "3D render", ", ", "illustration", ")"]
+      },
+      "conceptStyle": {
+        "title": "Style:",
+        "desc": [" The artistic style. (e.g., ", "hyperrealistic", ", ", "impressionistic", ", ", "steampunk", ", ", "cyberpunk", ")"]
+      },
+      "conceptLighting": {
+        "title": "Lighting:",
+        "desc": [" How the scene is lit. (e.g., ", "cinematic lighting", ", ", "soft morning light", ", ", "dramatic shadows", ")"]
+      },
+      "conceptColor": {
+        "title": "Color:",
+        "desc": [" Dominant colors or mood. (e.g., ", "vibrant neon colors", ", ", "monochromatic blue tones", ")"]
+      },
+      "conceptComposition": {
+        "title": "Composition:",
+        "desc": [" How the subject is framed. (e.g., ", "wide-angle shot", ", ", "close-up portrait", ", ", "from above", ")"]
+      },
+      "examplesTitle": "Putting It All Together: Examples",
+      "imageExampleTitle": "🖼️ Image Example",
+      "imageExample": {
+          "prompt": "A hyperrealistic photograph of a wise old owl wearing a tiny monocle, perched on a stack of ancient books in a dusty, sunlit library, cinematic lighting, sharp focus.",
+          "breakdown": {
+              "medium": "hyperrealistic photograph",
+              "subject": "wise old owl wearing a tiny monocle",
+              "environment": {"title": "Environment:", "value": "on a stack of ancient books in a dusty, sunlit library"},
+              "lighting": "cinematic lighting",
+              "composition": "sharp focus"
+          }
+      },
+      "videoExampleTitle": "🎬 Video Example",
+      "videoExample": {
+          "prompt": "A cinematic slow-motion shot of a majestic eagle soaring through a dramatic, stormy sky, with lightning flashing in the background, hyper-detailed feathers, 8K resolution.",
+          "breakdown": {
+              "action": {"title": "Action & Style:", "value": "cinematic slow-motion shot of a majestic eagle soaring"},
+              "environment": {"title": "Environment:", "value": "through a dramatic, stormy sky, with lightning flashing"},
+              "details": {"title": "Details:", "value": "hyper-detailed feathers, 8K resolution"}
+          }
+      },
+      "bestPracticesTitle": "Best Practices",
+      "practiceSpecific": {
+        "title": "Be Specific:",
+        "desc": [" Instead of ", "a car", ", try ", "a vintage red sports car from the 1960s", "."]
+      },
+      "practiceAdjectives": {
+        "title": "Use Adjectives:",
+        "desc": [" Words like ", "majestic", ", ", "serene", ", ", "chaotic", ", or ", "eerie", " can dramatically change the mood."]
+      },
+      "practiceCombine": {
+        "title": "Combine Styles:",
+        "desc": [" Don't be afraid to mix and match styles, like ", "a steampunk astronaut in a pop art style", "."]
+      },
+      "practiceScene": {
+        "title": "Set the Scene:",
+        "desc": "Describe the environment, time of day, and weather to build a complete picture."
+      },
+      "practiceNegative": {
+        "title": "Use Negative Prompts:",
+        "desc": [" Use the negative prompt field to remove things you don't want, such as ", "blurry, text, watermark", "."]
+      }
+    },
+    "imageEditor": {
+      "title": "Image Editor",
+      "modeLabel": "Mode",
+      "genFillMode": "Generative Fill",
+      "outpaintMode": "Outpaint",
+      "toolsLabel": "Tools",
+      "brushTitle": "Brush",
+      "eraserTitle": "Eraser",
+      "hideMaskTitle": "Hide Mask",
+      "showMaskTitle": "Show Mask",
+      "clearMaskButton": "Clear Mask",
+      "frameSizeLabel": "Frame Size",
+      "promptLabel": "Prompt",
+      "promptPlaceholderInpaint": "e.g., add a hat, remove the person...",
+      "promptPlaceholderOutpaint": "e.g., a beautiful meadow, the surface of Mars...",
+      "generateButton": "Generate"
+    }
+  }
+}

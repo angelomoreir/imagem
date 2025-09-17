@@ -1,0 +1,207 @@
+
+{
+  "header": {
+    "title": "Nano Banana",
+    "galleryButton": "As Minhas Criações"
+  },
+  "languages": {
+    "en": "English",
+    "pt-pt": "Português"
+  },
+  "controls": {
+    "mode": {
+      "image": "Imagem",
+      "video": "Vídeo"
+    },
+    "promptLabel": "Descreva a Sua Visão",
+    "promptPlaceholderImage": "ex: Uma pintura a óleo de um robô num jardim...",
+    "promptPlaceholderVideo": "ex: Uma filmagem cinematográfica de um astronauta guaxinim...",
+    "promptHistoryTitle": "Histórico de Prompts",
+    "promptBuilderTitle": "Construtor de Prompts",
+    "expandTitle": "Expandir",
+    "promptingTipsTitle": "Dicas de Prompting",
+    "translateTitle": "Traduzir para Inglês",
+    "negativePromptLabel": "Prompt Negativo (Opcional)",
+    "negativePromptPlaceholder": "ex: desfocado, texto, marca d'água...",
+    "baseImageLabel": "Imagem de Base (Opcional)",
+    "blendImageLabel": "Imagem de Mistura (Opcional)",
+    "aspectRatioLabel": "Proporção",
+    "advancedSettingsTitle": "Definições Avançadas",
+    "seedLabel": "Seed",
+    "seedPlaceholder": "Aleatório",
+    "seedRandomButtonTitle": "Gerar Seed Aleatória",
+    "seedDescription": "Use a mesma seed para obter resultados semelhantes para um prompt.",
+    "generateButton": "Criar",
+    "generateButtonEditing": "Gerar",
+    "generateButtonVideo": "Gerar Vídeo",
+    "clearAllButton": "Limpar Tudo"
+  },
+  "mediaDisplay": {
+    "welcomeTitle": "Bem-vindo ao Nano Banana Studio",
+    "welcomeMessage": "A sua jornada criativa começa à esquerda. Vamos criar algo incrível!",
+    "downloadTitle": "Transferir",
+    "useAsBaseTitle": "Usar como Imagem de Base",
+    "editTitle": "Editar Imagem"
+  },
+  "loading": {
+    "image": "A criar a sua visão...",
+    "edit": "A aplicar as edições...",
+    "videoInit": "A iniciar a geração de vídeo...",
+    "videoFinalizing": "A finalizar o vídeo...",
+    "videoMessages": [
+      "A aquecer o sintetizador de vídeo...",
+      "A reticular splines...",
+      "A sondar por entrelaçamento quântico...",
+      "A agrupar píxeis em formação...",
+      "A aplicar brilho com aroma a banana...",
+      "A finalizar o fluxo temporal...",
+      "Quase lá, apenas a polir os fotões..."
+    ]
+  },
+  "errors": {
+    "translationFailed": "A tradução falhou.",
+    "videoUriError": "A geração de vídeo terminou, mas o servidor não retornou um URI de vídeo.",
+    "videoFailed": "A geração de vídeo falhou: {{message}}",
+    "imageEditor": {
+      "promptRequired": "Por favor, insira um prompt para descrever a sua edição.",
+      "maskNotFound": "Canvas da máscara não encontrado",
+      "exportContextError": "Não foi possível criar o contexto de exportação",
+      "baseContextError": "Não foi possível criar o contexto de base",
+      "maskContextError": "Não foi possível criar o contexto da máscara",
+      "editFailed": "Falha ao editar a imagem."
+    }
+  },
+  "imageUploader": {
+    "prompt": "Arraste e solte ou ",
+    "promptLink": "clique para carregar",
+    "removeTitle": "Remover imagem",
+    "fileTypeError": "Por favor, carregue um ficheiro de imagem."
+  },
+  "promptHistory": {
+    "empty": "O seu histórico de prompts está vazio.",
+    "deleteTitle": "Eliminar do histórico",
+    "clearAll": "Limpar Todo o Histórico"
+  },
+  "modals": {
+    "promptEditor": {
+      "title": "Editor de Prompt",
+      "placeholder": "Crie a sua visão detalhada aqui...",
+      "doneButton": "Feito"
+    },
+    "gallery": {
+      "title": "As Minhas Criações",
+      "reloadTitle": "Recarregar Criação",
+      "deleteTitle": "Eliminar Criação",
+      "confirmDelete": "Certeza?",
+      "emptyTitle": "A sua galeria está vazia.",
+      "emptyMessage": "Comece a criar para ver as suas obras-primas aqui!"
+    },
+    "promptBuilder": {
+      "title": "Construtor de Prompts",
+      "steps": ["Tipo de Imagem", "Assunto", "Estilo Artístico", "Detalhes"],
+      "imageTypes": ["Fotografia", "Ilustração", "Render 3D", "Pintura a Óleo", "Esboço a Carvão"],
+      "artStyles": ["Cinematográfico", "Vintage", "Minimalista", "Hiper-realista", "Fantasia", "Abstrato", "Pop Art"],
+      "step1Title": "Que tipo de imagem está a criar?",
+      "step2Title": "Qual é o assunto principal?",
+      "step2Placeholder": "ex: Uma coruja velha e sábia a ler um livro",
+      "step3Title": "Escolha um estilo artístico.",
+      "step4Title": "Algum detalhe adicional? (Opcional)",
+      "step4Placeholder": "ex: sentada num ramo numa floresta mágica, iluminação volumétrica",
+      "backButton": "Voltar",
+      "nextButton": "Próximo",
+      "buildButton": "Construir Prompt",
+      "buildError": "Falha ao construir o prompt."
+    },
+    "promptHelper": {
+      "title": "Ajudante de Prompt",
+      "tabTitle": "Guia de Prompt",
+      "promptLabel": "Prompt:",
+      "breakdownLabel": "Análise:",
+      "coreConceptsTitle": "Conceitos Essenciais",
+      "coreConceptsIntro": "Um bom prompt é como uma receita. Quanto mais precisos forem os seus ingredientes, melhor será o resultado. Combine estes conceitos para dar vida à sua visão:",
+      "conceptSubject": {
+        "title": "Assunto:",
+        "desc": [" O foco principal. O que quer ver? (ex: ", "um leão majestoso", ", ", "uma paisagem urbana futurista", ")"]
+      },
+      "conceptMedium": {
+        "title": "Meio:",
+        "desc": [" A forma da arte. (ex: ", "fotografia", ", ", "pintura a óleo", ", ", "render 3D", ", ", "ilustração", ")"]
+      },
+      "conceptStyle": {
+        "title": "Estilo:",
+        "desc": [" O estilo artístico. (ex: ", "hiper-realista", ", ", "impressionista", ", ", "steampunk", ", ", "cyberpunk", ")"]
+      },
+      "conceptLighting": {
+        "title": "Iluminação:",
+        "desc": [" Como a cena é iluminada. (ex: ", "iluminação cinematográfica", ", ", "luz suave da manhã", ", ", "sombras dramáticas", ")"]
+      },
+      "conceptColor": {
+        "title": "Cor:",
+        "desc": [" Cores dominantes ou estado de espírito. (ex: ", "cores neon vibrantes", ", ", "tons monocromáticos de azul", ")"]
+      },
+      "conceptComposition": {
+        "title": "Composição:",
+        "desc": [" Como o assunto é enquadrado. (ex: ", "plano geral", ", ", "retrato em primeiro plano", ", ", "de cima", ")"]
+      },
+      "examplesTitle": "Juntar Tudo: Exemplos",
+      "imageExampleTitle": "🖼️ Exemplo de Imagem",
+      "imageExample": {
+          "prompt": "Uma fotografia hiper-realista de uma coruja velha e sábia usando um pequeno monóculo, empoleirada numa pilha de livros antigos numa biblioteca empoeirada e iluminada pelo sol, iluminação cinematográfica, foco nítido.",
+          "breakdown": {
+              "medium": "fotografia hiper-realista",
+              "subject": "coruja velha e sábia usando um pequeno monóculo",
+              "environment": {"title": "Ambiente:", "value": "numa pilha de livros antigos numa biblioteca empoeirada e iluminada pelo sol"},
+              "lighting": "iluminação cinematográfica",
+              "composition": "foco nítido"
+          }
+      },
+      "videoExampleTitle": "🎬 Exemplo de Vídeo",
+      "videoExample": {
+          "prompt": "Uma filmagem cinematográfica em câmara lenta de uma águia majestosa a voar por um céu dramático e tempestuoso, com relâmpagos a brilhar no fundo, penas hiper-detalhadas, resolução 8K.",
+          "breakdown": {
+              "action": {"title": "Ação e Estilo:", "value": "filmagem cinematográfica em câmara lenta de uma águia majestosa a voar"},
+              "environment": {"title": "Ambiente:", "value": "por um céu dramático e tempestuoso, com relâmpagos a brilhar"},
+              "details": {"title": "Detalhes:", "value": "penas hiper-detalhadas, resolução 8K"}
+          }
+      },
+      "bestPracticesTitle": "Melhores Práticas",
+      "practiceSpecific": {
+        "title": "Seja Específico:",
+        "desc": [" Em vez de ", "um carro", ", tente ", "um carro desportivo vermelho vintage dos anos 60", "."]
+      },
+      "practiceAdjectives": {
+        "title": "Use Adjetivos:",
+        "desc": [" Palavras como ", "majestoso", ", ", "sereno", ", ", "caótico", ", ou ", "misterioso", " podem mudar drasticamente o ambiente."]
+      },
+      "practiceCombine": {
+        "title": "Combine Estilos:",
+        "desc": [" Não tenha medo de misturar e combinar estilos, como ", "um astronauta steampunk em estilo pop art", "."]
+      },
+      "practiceScene": {
+        "title": "Defina o Cenário:",
+        "desc": "Descreva o ambiente, a hora do dia e o tempo para construir uma imagem completa."
+      },
+      "practiceNegative": {
+        "title": "Use Prompts Negativos:",
+        "desc": [" Use o campo de prompt negativo para remover coisas que não quer, como ", "desfocado, texto, marca d'água", "."]
+      }
+    },
+    "imageEditor": {
+      "title": "Editor de Imagem",
+      "modeLabel": "Modo",
+      "genFillMode": "Preench. Generativo",
+      "outpaintMode": "Outpaint",
+      "toolsLabel": "Ferramentas",
+      "brushTitle": "Pincel",
+      "eraserTitle": "Borracha",
+      "hideMaskTitle": "Ocultar Máscara",
+      "showMaskTitle": "Mostrar Máscara",
+      "clearMaskButton": "Limpar Máscara",
+      "frameSizeLabel": "Tamanho da Moldura",
+      "promptLabel": "Prompt",
+      "promptPlaceholderInpaint": "ex: adicionar um chapéu, remover a pessoa...",
+      "promptPlaceholderOutpaint": "ex: um belo prado, a superfície de Marte...",
+      "generateButton": "Gerar"
+    }
+  }
+}
